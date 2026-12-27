@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Academic homepage of Daegeun Yoon, Senior Researcher at ETRI and Ph.D. in Electrical Engineering from KAIST.">
+<title>Daegeun Yoon | Academic Homepage</title>
+<style>
+:root { --bg:#faf9f7; --ink:#1f252e; --muted:#626975; --blue:#173b6d; --line:#dde0e3; --max:1320px; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:104px; }
+body { margin:0; color:var(--ink); background:var(--bg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; font-size:18px; line-height:1.65; }
+a { color:var(--blue); text-decoration:none; text-underline-offset:4px; }
+a:hover { text-decoration:underline; }
+:focus-visible { outline:2px solid var(--blue); outline-offset:4px; border-radius:2px; }
+.header { position:sticky; top:0; z-index:10; background:rgba(250,249,247,.97); border-bottom:1px solid var(--line); }
+.header-inner { max-width:var(--max); margin:0 auto; padding:0 30px; display:flex; align-items:center; justify-content:space-between; gap:28px; min-height:72px; }
+.brand { color:var(--ink); font-size:24px; font-weight:700; letter-spacing:-.04em; white-space:nowrap; }
+.nav { display:flex; align-items:center; gap:20px; overflow-x:auto; scrollbar-width:thin; }
+.nav a { font-size:18px; font-weight:500; white-space:nowrap; color:#434b56; padding:24px 0 22px; border-bottom:2px solid transparent; }
+.nav a:hover,.nav a.active { color:var(--blue); text-decoration:none; border-bottom-color:var(--blue); }
+.layout { max-width:var(--max); margin:0 auto; padding:64px 30px 70px; display:grid; grid-template-columns:218px minmax(0,1fr); gap:68px; align-items:start; }
+.profile { position:sticky; top:108px; }
+.portrait { display:block; width:100%; height:218px; aspect-ratio:1/1; object-fit:cover; object-position:50% 30%; border-radius:5px; }
+.profile h2 { font-size:25px; line-height:1.25; margin:20px 0 5px; letter-spacing:-.025em; }
+.profile p { color:var(--muted); margin:0; line-height:1.6; font-size:17px; }
+.contact { display:flex; flex-direction:column; gap:8px; margin-top:25px; align-items:flex-start; }
+.contact a { font-size:17px; font-weight:500; overflow-wrap:anywhere; }
+.content { min-width:0; }
+.intro { padding-bottom:36px; }
+.intro h1 { font-size:clamp(40px,calc(5vw + 2px),58px); letter-spacing:-.055em; line-height:1.1; margin:0 0 8px; font-weight:720; }
+.subtitle { font-size:clamp(22px,calc(2.6vw + 2px),28px); font-weight:500; color:var(--muted); margin:0 0 20px; letter-spacing:-.03em; }
+.bio { margin:0; max-width:720px; font-size:19px; line-height:1.75; }
+.research-interests { margin-top:24px; }
+.research-interests h2 { margin:0 0 10px; font-size:23px; line-height:1.35; font-weight:650; letter-spacing:-.025em; }
+.interest-list { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0; }
+.interest-list li { border:1px solid #d9e1eb; background:#eef2f6; color:var(--blue); font-size:17px; font-weight:500; line-height:1.5; padding:5px 12px; border-radius:5px; }
+section { border-top:1px solid var(--line); padding:30px 0 29px; scroll-margin-top:4px; }
+section h2 { margin:0 0 20px; font-size:29px; font-weight:700; letter-spacing:-.035em; line-height:1.3; }
+.entry { margin:0 0 24px; }
+.entry:last-child { margin-bottom:0; }
+.entry-head { display:flex; align-items:baseline; justify-content:space-between; gap:18px; }
+.entry h3 { font-size:19px; font-weight:650; letter-spacing:-.012em; line-height:1.5; margin:0 0 3px; }
+.entry time { color:var(--muted); font-size:18px; white-space:nowrap; }
+.entry p { margin:0; line-height:1.6; }
+.entry p + p { margin-top:2px; }
+.project-details { margin:4px 0 0; padding-left:1.2em; line-height:1.55; }
+.project-details li + li { margin-top:4px; }
+.project-details li::marker { color:var(--muted); }
+.detail, .venue { font-size:17px; color:var(--muted); }
+.role-date { font-size:18px; }
+.venue { font-style:italic; }
+.publication h3 { color:var(--blue); }
+.name { font-weight:650; }
+.foot { max-width:var(--max); margin:0 auto; padding:0 30px 30px; }
+.foot-inner { display:flex; gap:15px; justify-content:space-between; align-items:center; color:var(--muted); border-top:1px solid var(--line); padding:20px 0 0; font-size:15px; }
+@media(max-width:1180px) { .header-inner { flex-direction:column; align-items:flex-start; gap:0; padding:12px 22px 0; } .nav { width:100%; gap:21px; } .nav a { padding:12px 0; } html { scroll-padding-top:126px; } .profile { top:136px; } }
+@media(max-width:960px) { .layout { padding:40px 22px 55px; gap:36px; grid-template-columns:190px minmax(0,1fr); } .portrait { height:190px; } }
+@media(max-width:620px) { .layout { display:block; padding:30px 20px 40px; } .profile { position:static; display:grid; grid-template-columns:110px 1fr; gap:16px; align-items:center; margin-bottom:35px; } .portrait { grid-row:1 / span 2; height:110px; } .profile h2 { margin:0 0 4px; font-size:21px; } .profile p { font-size:16px; } .contact { grid-column:2; flex-direction:row; margin-top:-10px; gap:16px; flex-wrap:wrap; } .intro h1 { font-size:41px; } .intro .bio { font-size:18px; } .entry-head { display:block; } .entry time { display:block; margin:0 0 4px; } .entry h3 { margin-bottom:3px; } section h2 { font-size:27px; } .foot { padding:0 20px 22px; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body id="top">
+<header class="header">
+  <div class="header-inner">
+    <a class="brand" href="#top">Daegeun Yoon</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#work-experience">Work experience</a>
+      <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
+      <a href="#books">Books</a>
+      <a href="#projects">Projects</a>
+      <a href="#invited-talks">Invited talks</a>
+      <a href="assets/Daegeun_Yoon_CV.pdf" target="_blank" rel="noopener" aria-label="CV (opens PDF in a new tab)">CV</a>
+    </nav>
+  </div>
+</header>
+<main class="layout">
+  <aside class="profile" aria-label="Profile">
+    <img class="portrait" src="assets/profile.webp" alt="Daegeun Yoon" width="1086" height="1448">
+    <div>
+      <h2>Daegeun Yoon, Ph.D.</h2>
+      <p>Senior Researcher, ETRI<br>Ph.D., KAIST</p>
+    </div>
+    <div class="contact">
+      <a href="mailto:ydgcjh2019@gmail.com">ydgcjh2019@gmail.com</a>
+    </div>
+  </aside>
+  <div class="content">
+    <div class="intro">
+      <h1>Daegeun Yoon</h1>
+      <p class="subtitle">Network &amp; Security Researcher</p>
+      <p class="bio">I am a Senior Researcher at the Electronics and Telecommunications Research Institute (ETRI) and hold a Ph.D. in Electrical Engineering from the Korea Advanced Institute of Science and Technology (KAIST).</p>
+      <div class="research-interests" aria-labelledby="interests-heading">
+        <h2 id="interests-heading">Research interests</h2>
+        <ul class="interest-list" role="list">
+          <li>Web PKI</li>
+          <li>Distributed Networks</li>
+          <li>Blockchain</li>
+          <li>Routing and Switching</li>
+        </ul>
+      </div>
+    </div>
+    <section id="work-experience" aria-labelledby="work-heading">
+      <h2 id="work-heading">Work experience</h2>
+      <article class="entry">
+        <div class="entry-head"><h3>Electronics and Telecommunications Research Institute (ETRI)</h3><time>Jan. 2016 – Present</time></div>
+        <p>Senior Researcher <span class="detail role-date">(Mar. 2023 – Present)</span></p>
+        <p>Researcher <span class="detail role-date">(Jan. 2016 – Feb. 2023)</span></p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>World Bank</h3><time>Jun. 2023</time></div>
+        <p>Short-term Consultant</p>
+      </article>
+    </section>
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <article class="entry">
+        <div class="entry-head"><h3>Korea Advanced Institute of Science and Technology (KAIST)</h3><time>Jan. 2019 – Feb. 2027</time></div>
+        <p>Ph.D. in Electrical Engineering</p>
+        <p class="detail">Advisor: Yongdae Kim</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Stony Brook University</h3><time>Jan. 2015 – Dec. 2015</time></div>
+        <p>M.S. in Electrical Engineering</p><p class="detail">Advisor: Xin Wang</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Stony Brook University</h3><time>Aug. 2012 – Dec. 2014</time></div>
+        <p>B.S. in Computer Engineering</p>
+      </article>
+    </section>
+    <section id="publications" aria-labelledby="pub-heading">
+      <h2 id="pub-heading">Publications</h2>
+      <article class="entry publication">
+        <h3>Delegation of TLS Authentication to CDNs using Revocable Delegated Credentials</h3>
+        <p><span class="name">Daegeun Yoon</span>, Taejoong Chung, and Yongdae Kim</p>
+        <p class="venue">Annual Computer Security Applications Conference (ACSAC), Dec. 2023.</p>
+      </article>
+      <article class="entry publication">
+        <h3>Connecting Robots with Concurrent Exploration of Control and Communications</h3>
+        <p>Zhe Yan, Xin Wang, <span class="name">Daegeun Yoon</span>, and Dongliang Xie</p>
+        <p class="venue">IEEE International Conference on Mobile Ad Hoc and Sensor Systems (MASS), Oct. 2015.</p>
+      </article>
+    </section>
+    <section id="books" aria-labelledby="books-heading">
+      <h2 id="books-heading">Books</h2>
+      <article class="entry">
+        <div class="entry-head"><h3>A Structural Analysis of Self-Sovereign Identity</h3><time>Jun. 2020</time></div>
+        <p lang="ko">자기주권 신원증명 구조분석서</p>
+        <p class="detail">Author: Daegeun Yoon · Publisher: Jpub</p>
+        <p class="venue">Top 100 IT &amp; Mobile Bestseller on YES24</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Learning Blockchain with Hyperledger Fabric</h3><time>Nov. 2018</time></div>
+        <p lang="ko">하이퍼레저 패브릭으로 배우는 블록체인</p>
+        <p class="detail">Author: Daegeun Yoon · Publisher: Jpub</p>
+        <p class="venue">Top 20 IT &amp; Mobile Bestseller on YES24</p>
+      </article>
+    </section>
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <article class="entry">
+        <div class="entry-head"><h3>Developing a data trading platform using blockchains and DID</h3><time>Jan. 2019 – Dec. 2023</time></div>
+        <ul class="project-details">
+          <li>Developed an Ethereum-based data trading platform using decentralized identifiers (DIDs).</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Development of DIstributed Self-Sovereign Identity Management Technology using Blockchain</h3><time>Apr. 2019 – Dec. 2020</time></div>
+        <ul class="project-details">
+          <li>Led the development of a self-sovereign identity platform using DIDs and verifiable credentials (VCs).</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Development of Distributed Hyper-connectivity Trustworthy ICT Infrastructure Technology</h3><time>Jun. 2017 – Dec. 2018</time></div>
+        <ul class="project-details">
+          <li>Built a reward- and reputation-based document management system using Hyperledger Fabric.</li>
+          <li>Built a cloud testbed to automate Hyperledger Fabric and Ethereum deployments.</li>
+          <li>Researched blockchain platforms for South Korea's IT infrastructure.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Moving Target Defense</h3><time>Jan. 2016 – Feb. 2018</time></div>
+        <ul class="project-details">
+          <li>Developed virtual network functions (VNFs) for deep packet inspection (DPI) and lightweight intrusion detection on an SDN switch.</li>
+          <li>Implemented the modules using Mellanox EZchip and its C SDK.</li>
+        </ul>
+      </article>
+    </section>
+    <section id="patents" aria-labelledby="patents-heading">
+      <h2 id="patents-heading">Patents</h2>
+      <article class="entry">
+        <div class="entry-head"><h3>TLS-Based Authentication Method Without Intervention of Certificate Authority</h3><time>Sep. 2026</time></div>
+        <p lang="ko">인증 기관의 개입없는 TLS 기반 인증 방법</p>
+        <p class="detail">KR 10-3019728-0000 · Inventor: Daegeun Yoon</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Method of Managing Authentication Information of a Certificate Independently of a Certificate Authority</h3><time>Nov. 2025</time></div>
+        <p class="detail">US 12,513,007 B2 · Inventor: Daegeun Yoon</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>TLS-Based Authentication Method Without Intervention of Certificate Authority</h3><time>Nov. 2025</time></div>
+        <p class="detail">US 12,476,828 B2 · Inventor: Daegeun Yoon</p>
+      </article>
+    </section>
+    <section id="invited-talks" aria-labelledby="talks-heading">
+      <h2 id="talks-heading">Invited talks</h2>
+      <article class="entry">
+        <div class="entry-head"><h3>Exploring Decentralized Identifiers as the Future of Identity: Insights from a Korean Use Case</h3><time>Jun. 2023</time></div>
+        <p class="detail">World Bank Group</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Understanding Decentralized Identifiers, Verifiable Credentials, and Hyperledger Indy</h3><time>Jul. 2021</time></div>
+        <p class="detail">Bank of Korea (<span lang="ko">한국은행</span>)</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Private Blockchains and Fabric CA</h3><time>May 2021</time></div>
+        <p class="detail">Korea Minting, Security Printing &amp; ID Card Operating Corporation (KOMSCO, <span lang="ko">한국조폐공사</span>)</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Analysis of Hyperledger Indy</h3><time>Aug. 2020</time></div>
+        <p class="detail">LG CNS</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Private Blockchains and Hyperledger Fabric in Practice</h3><time>May 2019</time></div>
+        <p class="detail">KICS (<span lang="ko">한국통신학회</span>)</p>
+      </article>
+    </section>
+  </div>
+</main>
+<footer class="foot"><div class="foot-inner"><span>© Daegeun Yoon</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
+const sections = [...document.querySelectorAll('main section')];
+function updateNavigation() {
+  const marker = Math.max(document.querySelector('.header').getBoundingClientRect().bottom + 36, parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) + 10);
+  let current = sections.filter(s => s.getBoundingClientRect().top <= marker).pop();
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 3) current = sections[sections.length - 1];
+  for (const link of navLinks) {
+    const active = current && link.hash === '#' + current.id;
+    link.classList.toggle('active', !!active);
+    if (active) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current');
+  }
+}
+addEventListener('scroll', updateNavigation, { passive: true });
+addEventListener('resize', updateNavigation);
+updateNavigation();
+</script>
+</body>
+</html>
